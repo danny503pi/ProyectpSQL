@@ -1,0 +1,243 @@
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\bin\Debug\Restaurante.exe.config
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\bin\Debug\Restaurante.exe
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\bin\Debug\Restaurante.pdb
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.AssemblyReference.cache
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.Bebidas.resources
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.Login.resources
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.Menú.resources
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.Platillos.resources
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.Postres.resources
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.Properties.Resources.resources
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.GenerateResource.cache
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.CoreCompileInputs.cache
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.exe
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.pdb
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.exe.config
+C:\Users\Mi pc\Desktop\Restaurante\Restaurante\obj\Debug\Restaurante.Factura.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.AssemblyReference.cache
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Bebidas.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datospostres.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_3_leches.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_atol.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_bebidas.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_cafe.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_cena.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_chocolate.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_de_paltillos.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_flan.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_panes.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_quesadillas.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_soda.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_tortas.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Factura.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Login.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Menú.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Platillos.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Postres.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Properties.Resources.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Registro.resources
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.GenerateResource.cache
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.CoreCompileInputs.cache
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\bin\Debug\Restaurante.exe.config
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\bin\Debug\Restaurante.exe
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\bin\Debug\Restaurante.pdb
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.exe
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.pdb
+C:\Users\Mi pc\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.exe.config
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\bin\Debug\Restaurante.exe.config
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\bin\Debug\Restaurante.exe
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\bin\Debug\Restaurante.pdb
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Bebidas.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datospostres.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_3_leches.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_atol.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_bebidas.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_cafe.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_cena.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_chocolate.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_de_paltillos.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_flan.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_panes.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_quesadillas.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_soda.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_tortas.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Factura.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Login.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Menú.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Platillos.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Postres.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Properties.Resources.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Registro.resources
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.exe
+C:\Users\User\Desktop\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.pdb
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\bin\Debug\Restaurante.exe.config
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\bin\Debug\Restaurante.exe
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\bin\Debug\Restaurante.pdb
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Bebidas.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datospostres.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_3_leches.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_atol.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_bebidas.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_cafe.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_cena.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_chocolate.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_de_paltillos.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_flan.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_panes.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_quesadillas.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_soda.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_tortas.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Factura.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Login.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Menú.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Platillos.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Postres.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Properties.Resources.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Registro.resources
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.GenerateResource.cache
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.exe
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.pdb
+C:\Users\User\Desktop\Profe Javier\Módulo 1.5\Etapa de informarse\Restaurante\Restaurante\obj\Debug\Restaurante.Entradas.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\bin\Debug\Restaurante.exe.config
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\bin\Debug\Restaurante.exe
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\bin\Debug\Restaurante.pdb
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Bebidas.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datospostres.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_3_leches.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_atol.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_cafe.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_carne.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_cena.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_chocolate.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_de_paltillos.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_ensalada.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_flan.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_lasaña.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_licuado.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_panes.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_papas.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_paslimon.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_quesadillas.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_sandwich.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_soda.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_sopa.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_tamales.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_tartaleta.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_te.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_torrejas.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_tortas.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Entradas.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Factura.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Login.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Menú.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Platillos.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Postres.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Properties.Resources.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Registro.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.Resumen.resources
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.GenerateResource.cache
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.exe
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.pdb
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\bin\Debug\Restaurante.exe.manifest
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\bin\Debug\Restaurante.application
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.exe.manifest
+C:\Users\User\Desktop\RESTAURANTE LA ESQUINA DEL SABOR\Restaurante\Restaurante\obj\Debug\Restaurante.application
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.AssemblyReference.cache
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Bebidas.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datospostres.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_3_leches.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_atol.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_cafe.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_carne.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_cena.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_chocolate.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_de_paltillos.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_ensalada.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_flan.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_lasaña.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_licuado.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_panes.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_papas.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_paslimon.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_quesadillas.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_sandwich.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_soda.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_sopa.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_tamales.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_tartaleta.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_te.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_torrejas.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_tortas.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Entradas.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Factura.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Login.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Menú.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Platillos.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Postres.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Properties.Resources.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Registro.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Resumen.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.GenerateResource.cache
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.CoreCompileInputs.cache
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.exe
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.pdb
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\bin\Debug\Restaurante.exe.config
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\bin\Debug\Restaurante.exe.manifest
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\bin\Debug\Restaurante.application
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\bin\Debug\Restaurante.exe
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\bin\Debug\Restaurante.pdb
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.exe.manifest
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.application
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\bin\Debug\Restaurante.exe.config
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\bin\Debug\Restaurante.exe.manifest
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\bin\Debug\Restaurante.application
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\bin\Debug\Restaurante.exe
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\bin\Debug\Restaurante.pdb
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.AssemblyReference.cache
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Bebidas.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datospostres.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_3_leches.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_atol.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_cafe.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_carne.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_cena.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_chocolate.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_de_paltillos.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_ensalada.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_flan.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_lasaña.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_licuado.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_panes.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_papas.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_paslimon.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_quesadillas.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_sandwich.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_soda.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_sopa.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_tamales.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_tartaleta.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_te.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_torrejas.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Datos_tortas.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Entradas.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Factura.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Login.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Menú.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Platillos.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Postres.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Properties.Resources.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Registro.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.Resumen.resources
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.GenerateResource.cache
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.csproj.CoreCompileInputs.cache
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.exe.manifest
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.application
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.exe
+C:\Users\Danny\Desktop\3 Tercer Año\Javi Gang\Modulo 1\Copia Proyecto con SQL\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\Restaurante\Restaurante\obj\Debug\Restaurante.pdb

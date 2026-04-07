@@ -1,0 +1,198 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\restaurante\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|solutionrelative:restaurante\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\restaurante\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|solutionrelative:restaurante\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|c:\\users\\danny\\desktop\\3 tercer a\u00F1o\\javi gang\\modulo 1\\copia proyecto con sql\\restaurante-la-esquina-del-sabor-final-main\\restaurante\\restaurante\\almacenamiento temporal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|solutionrelative:restaurante\\almacenamiento temporal.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\restaurante\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|solutionrelative:restaurante\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|c:\\users\\danny\\desktop\\3 tercer a\u00F1o\\javi gang\\modulo 1\\copia proyecto con sql\\restaurante-la-esquina-del-sabor-final-main\\restaurante\\restaurante\\datos_papas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|solutionrelative:restaurante\\datos_papas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|c:\\users\\danny\\desktop\\3 tercer a\u00F1o\\javi gang\\modulo 1\\copia proyecto con sql\\restaurante-la-esquina-del-sabor-final-main\\restaurante\\restaurante\\datos_papas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|solutionrelative:restaurante\\datos_papas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\restaurante\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|solutionrelative:restaurante\\factura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\restaurante\\resumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|solutionrelative:restaurante\\resumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\restaurante\\resumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|solutionrelative:restaurante\\resumen.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\restaurante\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|solutionrelative:restaurante\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\restaurante\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79E87ABD-E815-4D9B-AD2B-8B894DA07C8B}|Restaurante\\Restaurante.csproj|solutionrelative:restaurante\\registro.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Datos_papas.cs",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Datos_papas.cs",
+              "RelativeDocumentMoniker": "Restaurante\\Datos_papas.cs",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Datos_papas.cs",
+              "RelativeToolTip": "Restaurante\\Datos_papas.cs",
+              "ViewState": "AgIAADIAAAAAAAAAAAD4vzcAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T03:09:45.499Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Datos_papas.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Datos_papas.cs",
+              "RelativeDocumentMoniker": "Restaurante\\Datos_papas.cs",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Datos_papas.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Restaurante\\Datos_papas.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T03:09:43.182Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Almacenamiento temporal.cs",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Almacenamiento temporal.cs",
+              "RelativeDocumentMoniker": "Restaurante\\Almacenamiento temporal.cs",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Almacenamiento temporal.cs",
+              "RelativeToolTip": "Restaurante\\Almacenamiento temporal.cs",
+              "ViewState": "AgIAAC8AAAAAAAAAAAA0wDYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T03:06:27.516Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Factura.cs",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Factura.cs",
+              "RelativeDocumentMoniker": "Restaurante\\Factura.cs",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Factura.cs",
+              "RelativeToolTip": "Restaurante\\Factura.cs",
+              "ViewState": "AgIAANEAAAAAAAAAAAAqwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T02:06:35.695Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Factura.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Factura.cs",
+              "RelativeDocumentMoniker": "Restaurante\\Factura.cs",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Factura.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Restaurante\\Factura.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T02:06:04.879Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Resumen.cs",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Resumen.cs",
+              "RelativeDocumentMoniker": "Restaurante\\Resumen.cs",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Resumen.cs",
+              "RelativeToolTip": "Restaurante\\Resumen.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAQwI0AAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T02:05:23.931Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Resumen.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Resumen.cs",
+              "RelativeDocumentMoniker": "Restaurante\\Resumen.cs",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Resumen.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Resumen.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T02:05:17.765Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Registro.cs",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Registro.cs",
+              "RelativeDocumentMoniker": "Restaurante\\Registro.cs",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Registro.cs",
+              "RelativeToolTip": "Restaurante\\Registro.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAgwDYAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T01:33:54.989Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Registro.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Registro.cs",
+              "RelativeDocumentMoniker": "Restaurante\\Registro.cs",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Registro.cs [Dise\u00F1o]",
+              "RelativeToolTip": "..\\..\\..\\Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Registro.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T01:33:52.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Login.cs",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Login.cs",
+              "RelativeDocumentMoniker": "Restaurante\\Login.cs",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Login.cs",
+              "RelativeToolTip": "Restaurante\\Login.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAcwFUAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T00:03:07.063Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cs [Dise\u00F1o]",
+              "DocumentMoniker": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Login.cs",
+              "RelativeDocumentMoniker": "Restaurante\\Login.cs",
+              "ToolTip": "C:\\Users\\Danny\\Desktop\\3 Tercer A\u00F1o\\Javi Gang\\Modulo 1\\Copia Proyecto con SQL\\RESTAURANTE-LA-ESQUINA-DEL-SABOR-final-main\\Restaurante\\Restaurante\\Login.cs [Dise\u00F1o]",
+              "RelativeToolTip": "Restaurante\\Login.cs [Dise\u00F1o]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-07T00:03:04.051Z",
+              "EditorCaption": " [Dise\u00F1o]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
